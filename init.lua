@@ -272,6 +272,20 @@ require("lazy").setup({
                     globalstatus = true,
                     disabled_filetypes = { statusline = { "neo-tree", "lazy" } },
                 },
+                sections = {
+                    lualine_l = { 'branch', 'diff', 'diagnostics' },
+                    lualine_c = { 'filename' },
+                    lualine_x = { 
+                        {
+                            "filesize",
+                            icon = "󰯉", 
+                            color = { fg = "#7aa2f7" }, 
+                        },
+                        "encoding", 
+                        "fileformat", 
+                        "filetype" 
+                    },
+                }
             })
         end,
     },
@@ -321,3 +335,4 @@ require("lazy").setup({
         opts = { signs = { add = { text = "▎" }, change = { text = "▎" }, delete = { text = "" } } },
     },
 })
+
